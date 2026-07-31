@@ -1,0 +1,142 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Nirmala",
+      "email": "nirmala@gmail.com",
+      "password": "nirmala123"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "1",
+      "company": "Google",
+      "role": "Frontend Developer",
+      "location": "Hyderabad",
+      "salary": "₹18 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80",
+      "description": "Develop modern React applications and user-friendly interfaces."
+    },
+    {
+      "id": "2",
+      "company": "Microsoft",
+      "role": "Software Engineer",
+      "location": "Bengaluru",
+      "salary": "₹20 LPA",
+      "type": "Full Time",
+      "category": "Backend",
+      "rating": 4.7,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80",
+      "description": "Build cloud-based enterprise applications using Azure."
+    },
+    {
+      "id": "3",
+      "company": "Amazon",
+      "role": "Java Developer",
+      "location": "Hyderabad",
+      "salary": "₹17 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.6,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+      "description": "Develop scalable backend services using Java and Spring Boot."
+    },
+    {
+      "id": "4",
+      "company": "Infosys",
+      "role": "Full Stack Developer",
+      "location": "Mysuru",
+      "salary": "₹6 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.5,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80",
+      "description": "Work on enterprise software development projects."
+    },
+    {
+      "id": "5",
+      "company": "TCS",
+      "role": "React Developer",
+      "location": "Chennai",
+      "salary": "₹7 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=900&q=80",
+      "description": "Develop responsive web applications using React."
+    },
+    {
+      "id": "6",
+      "company": "Adobe",
+      "role": "UI Developer",
+      "location": "Noida",
+      "salary": "₹15 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
+      "description": "Design beautiful user interfaces and web experiences."
+    },
+    {
+      "id": "7",
+      "company": "Accenture",
+      "role": "Associate Software Engineer",
+      "location": "Hyderabad",
+      "salary": "₹4.6 LPA",
+      "type": "Full Time",
+      "category": "Fullstack",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80",
+      "description": "Develop enterprise applications using Java and React."
+    },
+    {
+      "id": "8",
+      "company": "IBM",
+      "role": "Application Developer",
+      "location": "Bengaluru",
+      "salary": "₹8 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+      "description": "Build enterprise software solutions for global clients."
+    },
+    {
+      "id": "9",
+      "company": "Deloitte",
+      "role": "Full Stack Developer",
+      "location": "Hyderabad",
+      "salary": "₹9 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+      "description": "Develop full-stack business applications using React and Node.js."
+    },
+    {
+      "id": "10",
+      "company": "Capgemini",
+      "role": "Software Engineer",
+      "location": "Pune",
+      "salary": "₹7.5 LPA",
+      "type": "Full Time",
+      "category": "Frontend",
+      "rating": 4.8,
+      "experience": "Fresher",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80",
+      "description": "Create enterprise software solutions and cloud applications."
+    }
+  ]
+}
